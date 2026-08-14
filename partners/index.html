@@ -10,24 +10,24 @@
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="../assets/site.css">
 <style>
-.hero {
+.lead-hero {
   background: var(--ink);
   color: var(--ground);
   padding: 5.5rem 0 4.5rem;
   margin-bottom: 0;
   border-bottom: none;
 }
-:root[data-theme="dark"] .hero { background: #060C0B; }
+:root[data-theme="dark"] .lead-hero { background: #060C0B; color: #E5EBE8; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .hero { background: #060C0B; }
+  :root:not([data-theme="light"]) .lead-hero { background: #060C0B; color: #E5EBE8; }
 }
-.hero .inner { max-width: 50rem; margin: 0 auto; padding: 0 1.5rem; }
-.hero .eyebrow { color: var(--ember); }
-.hero .eyebrow span::after { color: rgba(255,255,255,.28); }
-.hero h1 { font-size: var(--step-4); margin-bottom: 1.5rem; max-width: 16ch; }
-.hero .standfirst { color: rgba(255,255,255,.72); max-width: 44ch; font-size: var(--step-1); }
-:root[data-theme="dark"] .hero .standfirst { color: rgba(229,235,232,.72); }
-.hero .kicker {
+.lead-hero .inner { max-width: 50rem; margin: 0 auto; padding: 0 1.5rem; }
+.lead-hero .eyebrow { color: var(--ember); }
+.lead-hero .eyebrow span::after { color: rgba(255,255,255,.28); }
+.lead-hero h1 { font-size: var(--step-4); margin-bottom: 1.5rem; max-width: 16ch; }
+.lead-hero .standfirst { color: rgba(255,255,255,.72); max-width: 44ch; font-size: var(--step-1); }
+:root[data-theme="dark"] .lead-hero .standfirst { color: rgba(229,235,232,.72); }
+.lead-hero .kicker {
   margin-top: 2.5rem;
   font-size: var(--step--1);
   letter-spacing: .14em;
@@ -77,7 +77,7 @@
 </head>
 <body>
 
-<header class="hero">
+<header class="lead-hero">
   <div class="inner">
     <p class="eyebrow"><span>Ebb &amp; Ember</span><span>Portland, Oregon</span><span>Brand Partnerships</span></p>
     <h1>The room is small. The output isn't.</h1>
